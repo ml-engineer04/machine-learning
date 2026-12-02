@@ -9,3 +9,6 @@
 	 - output layer -> natijani chiqaradi
 
 
+-----------------------------------------------------
+accuray -> to'g'ri javoblar ulushi
+
